@@ -1,16 +1,52 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Tamires 👋</h1>
 
-<!--
-**tamiresvs/tamiresvs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer with experience in .NET, Angular and SQL Server  
 
-Here are some ideas to get you started:
+📈 Focused on clean code, agile development, and automated testing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 Passionate about creating accessible and intuitive user experiences  
+
+📍 Based in Dublin, Ireland
+
+🛂 Stamp 2 visa — open to part-time opportunities and career growth in Europe  
+
+---
+### 🚀 Core Tech Stack
+
+**Backend**  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="20"/> C# • 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="20"/> .NET • 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="20"/> Node.js  
+
+**Frontend**  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="20"/> Angular • 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="20"/> TypeScript  
+
+**Cloud & DevOps**  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg" width="20"/> Azure DevOps • 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="20"/> Git  
+
+**Databases**  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="20"/> PostgreSQL • 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="20"/> MongoDB • 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="20"/> MySQL • 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="20"/> SQL Server  
+
+### 🧪 Testing & Architecture
+
+✔ Unit Testing (NUnit • xUnit)  
+✔ Integration Testing  
+✔ Clean Code  
+✔ Monolithic Architecture  
+✔ Entity Framework  
+✔ Agile (Scrum • Kanban)  
+
+### 📚 Additional Experience (Exposure)
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="20"/> Microservices
+
+☁️ Kafka
+
+📊 Observability (logs • metrics • traces)  
+
+🗄️ Database objects (Views • Stored Procedures)  
